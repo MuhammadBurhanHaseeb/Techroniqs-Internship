@@ -1,6 +1,7 @@
 // src/api/api.js
 
-const API_URL = "http://localhost:5000";
+const API_URL = "https://MuhammadBurhan.pythonanywhere.com";
+
 
 // Helper function for making API requests
 const request = async (url, method = "GET", body = null, token = null) => {
